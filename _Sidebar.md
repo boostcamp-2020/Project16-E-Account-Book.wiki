@@ -5,4 +5,4 @@
 - 🤝  [API 명세서]()
 - 🔑  [데이터베이스]()
 - 🌴  [브랜치 전략](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%8C%B4-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- 🚥  [Ground Rule]()
+- 🚥  [Ground Rule](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%9A%A5-Team-Ground-Rule)
