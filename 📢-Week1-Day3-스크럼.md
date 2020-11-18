@@ -12,4 +12,4 @@
     - BE 프로젝트 생성 TS & Koa
     - FE 프로젝트 생성 TS & React 
     - 자동배포 Git Action
-    - tslint나 vs code extension 툴 설정
+    - ESlint, vs code extension 툴 설정
