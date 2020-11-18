@@ -14,7 +14,7 @@
   <div markdown="1">
     <ul>
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 2</a></li>
-      <li><a href="">Day 3</a></li>
+      <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 3</a></li>
       <li><a href="">Day 4</a></li>
 <li><a href="">Day 5</a></li>
     </ul>
