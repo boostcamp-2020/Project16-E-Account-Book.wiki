@@ -1,4 +1,4 @@
-## 허니 중 머니
+## 머니 중 허니
 
 ### 문서
 - 🗂  [BackLog](https://docs.google.com/spreadsheets/d/1BaVONJLvv911YMaRwExzqmGMBK1Jhyy16UbAbJw7feM/edit?ts=5fb213c9#gid=211076120)
