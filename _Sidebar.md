@@ -3,7 +3,7 @@
 ### 문서
 - 🗂  [BackLog](https://docs.google.com/spreadsheets/d/1BaVONJLvv911YMaRwExzqmGMBK1Jhyy16UbAbJw7feM/edit?ts=5fb213c9#gid=211076120)
 - 🤝  [API 명세서]()
-- 🔑  [데이터베이스](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/DB-%EC%84%A4%EA%B3%84)
+- 🔑  [데이터베이스](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%94%91-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-ERD)
 - 🌴  [브랜치 전략](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%8C%B4-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - 🚥  [Ground Rule](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%9A%A5-Team-Ground-Rule)
 - 📙  [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%99-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
