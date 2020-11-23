@@ -16,14 +16,27 @@
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 2</a></li>
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 3</a></li>
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 4</a></li>
-<li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day5-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 5</a></li>
+      <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week1-Day5-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 5</a></li>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+      <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week2-Day1-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 1</a></li>
+      <li><a>Day 2</a></li>
+      <li><a>Day 3</a></li>
+      <li><a>Day 4</a></li>
+      <li><a>Day 5</a></li>
     </ul>
   </div>
 </details>
 
 ### 🤔 스프린트 회고
-
+- [Sprint1](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%9D-Sprint1-%ED%9A%8C%EA%B3%A0)
 ### 📚 기술공유
-- [TypeScript](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/TypeScript)
+- [TypeScript](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%A1-TypeScript)
+- [CSS-in-JS](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%A1-CSS-in-JS)
 
 ### [💌 우리들의 행복한 추억](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%8C-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%ED%96%89%EB%B3%B5%ED%95%9C-%EC%B6%94%EC%96%B5)
