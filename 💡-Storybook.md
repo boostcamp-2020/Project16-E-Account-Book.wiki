@@ -102,7 +102,7 @@ export const ComplexStory = () => <MyComponent data={complexData} />;
 
 * 정규식을 사용하여 포함할 스토리, 제외할 스토리를 선언할 수도 있다.
 
-# 📌 `.storeis.js` 파일 작성법 알아보기
+# 📌 `.stories.js` 파일 작성법 알아보기
 
 아래 예제는 `js` 코드 바탕으로 예시를 작성하였습니다.
 
