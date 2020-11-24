@@ -37,6 +37,7 @@
 - [Sprint1](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%9D-Sprint1-%ED%9A%8C%EA%B3%A0)
 ### 📚 기술공유
 - [TypeScript](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%A1-TypeScript)
+- [Storybook](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%A1-Storybook)
 - [CSS-in-JS](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%A1-CSS-in-JS)
 
 ### [💌 우리들의 행복한 추억](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%92%8C-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%ED%96%89%EB%B3%B5%ED%95%9C-%EC%B6%94%EC%96%B5)
