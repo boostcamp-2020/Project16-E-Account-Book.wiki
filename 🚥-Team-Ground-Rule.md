@@ -13,17 +13,22 @@
 - 전부 리뷰어 걸어서 확인하기(코드 질문 && Approve 체크)
 - 리뷰할 때 잘한 부분은 칭찬해주기
 
+#### ✔ PR 제목 규칙
+- **FE개발** : FE-개발한 기능
+- **BE개발** : BE-개발한 기능
+- **Merge** : Merge-설명
+
 ### 📝 **커밋 규칙**
 
 ```jsx
-<type>(<scope>): (#IssueNumber) <subject>
+<type>(<scope>): <subject>
 <BLANK LINE>
 <body>
 <BLANK LINE>
 <footer>
 
 ---
-feat : (#10) 로그인 기능 구현
+feat : 로그인 기능 구현
 
 로그인 페이지 생성
 Oauth 연동
@@ -45,7 +50,7 @@ Oauth 연동
 - 궁금하거나 막혔을 때 짝프 요청하기
 - 초기 개발 환경설정
 
-### 📝 **`콜리타임(Collaboration Refactoring Time)`**
+### 📝 콜리타임(Collaboration Refactoring Time)
 스프린트 2-4기간 동안 금요일~일요일 사이에 남이 만든 기능중 개선하고 싶은 부분 개선하기
 - 간단한 CSS여도 좋고, 저장->등록 이정도의 사소한 개선도 좋다!
 - 모든 팀원이 최소 1 commit 이상하기
