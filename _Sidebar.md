@@ -27,7 +27,7 @@
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week2-Day1-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 1</a></li>
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/Week2-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 2</a></li>
       <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%A2-Week2-Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 3</a></li>
-      <li><a>Day 4</a></li>
+      <li><a href="https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/Week2-Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day 4</a></li>
       <li><a>Day 5</a></li>
     </ul>
   </div>
