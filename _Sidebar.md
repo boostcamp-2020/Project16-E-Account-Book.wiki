@@ -7,6 +7,10 @@
 - 🌴  [브랜치 전략](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%8C%B4-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - 🚥  [Ground Rule](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%9A%A5-Team-Ground-Rule)
 - 📙  [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%99-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 📖  [기획서](https://docs.google.com/presentation/d/12thfKEWAuGru1yVTi6mcAODbiICVqvVCyn-8CdVm-co/edit#slide=id.ga2bfb3af26_0_0)
+- 🔥  [Burn Down Chart](https://docs.google.com/spreadsheets/d/1BaVONJLvv911YMaRwExzqmGMBK1Jhyy16UbAbJw7feM/edit#gid=211076120)
+- 🔍  [Component 분석 및 제작 기록](https://docs.google.com/spreadsheets/d/1wt2um7iZP4Fv1va3QHKhf6xq5amupyk9OcmLf9HIZD0/edit#gid=623776676)
+
 
 ### 👨‍👩‍👦‍👦  데일리 스크럼
 <details>
