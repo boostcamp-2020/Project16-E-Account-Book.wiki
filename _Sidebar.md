@@ -37,6 +37,9 @@
   </div>
 </details>
 
+### 🧑‍🤝‍🧑  피어 세션
+- [Week2](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/Week2-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+  
 ### 🤔 스프린트 회고
 - [Sprint1](https://github.com/boostcamp-2020/Project16-E-Account-Book/wiki/%F0%9F%93%9D-Sprint1-%ED%9A%8C%EA%B3%A0)
 ### 📚 기술공유
