@@ -6,6 +6,8 @@
 | [@do02reen24](https://github.com/do02reen24) | [@Zigje9](https://github.com/Zigje9) | [@leejiwoo2002](https://github.com/leejiwoo2002) | [@JunYoung7](https://github.com/JunYoung7)
 
 ## 🤗 저희 팀을 소개합니다.
+![image](https://user-images.githubusercontent.com/50297117/100405764-9c9ae280-30a7-11eb-8939-1f160e8994ff.png)
+
 ### 🙋‍♂️ 저희 팀은...
 * 수원시민 2명, 안산시민 1명, 이천시민 1명으로 구성되어 있습니다.  :chicken::grapes::rice: 
 * 서울 맛집을 많이 알고 있는 **제구**님이 있어요! :shallow_pan_of_food: 
@@ -14,9 +16,9 @@
 * 요리와 힙합 음악을 좋아하는 요리 고수(?) **준영**님이 있어요~ 🍳
 * 오프라인으로 만나서 개발하는 것을 좋아해요! :coffee: 
 * 자유로운 야근 문화를 갖고 있어요 :night_with_stars: 
-* 저희 팀은 열정이 넘쳐요! 모든 팀원이 야간 근무에 매일 참가중입니다 :fire: 
+* 열정이 넘쳐요! 모든 팀원이 야간 근무에 매일 참가중입니다 :fire: 
 * 새벽까지 zoom을 켜놓고 각자 코딩해요~! 모르는게 있으면 서로 적극적으로 도와줍니다 :smile:
-
+* 코드 리뷰를 적극적으로 해요! 서로 꼼꼼하고 예리한 피드백을 주고 받는중입니다 :fire: 
 ### 🙋‍♂️ 주요 일정
 #### ✨ 저희 팀에는 매주 특별한 시간이 있어요!
 **콜리타임(Collaboration Refactoring Time)** 은 저희 팀에서 만든 특별한 시간입니다!
