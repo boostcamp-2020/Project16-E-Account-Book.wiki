@@ -27,3 +27,4 @@
 
 5. 확인하고 싶은 곳에 break point를 생성한 뒤에, 좌측에 Run and Debug 탭에서 start debugging 버튼 클릭하여 debugging을 수행할 수 있다.
 
+[참고] : https://thxwelchs.github.io/react-debug/
