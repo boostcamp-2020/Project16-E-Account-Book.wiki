@@ -10,7 +10,7 @@
 - 📖  [기획서](https://docs.google.com/presentation/d/12thfKEWAuGru1yVTi6mcAODbiICVqvVCyn-8CdVm-co/edit#slide=id.ga2bfb3af26_0_0)
 - 🔥  [Burn Down Chart](https://docs.google.com/spreadsheets/d/1BaVONJLvv911YMaRwExzqmGMBK1Jhyy16UbAbJw7feM/edit#gid=211076120)
 - 🔍  [Component 분석 및 제작 기록](https://docs.google.com/spreadsheets/d/1wt2um7iZP4Fv1va3QHKhf6xq5amupyk9OcmLf9HIZD0/edit#gid=623776676)
-
+- 🏃  [프로젝트 실행 방법]()
 
 ### 👨‍👩‍👦‍👦  데일리 스크럼
 <details>
